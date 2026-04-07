@@ -23,7 +23,6 @@ public class Principal {
     static int clave = 2211, saldo = 1000, consignar, retirar, opcion, ID = 1141, verificacion = 0, i = 1;
 
     public static void main(String[] args) {
-        try {
                 
         //Inicio del timer
         reiniciarTimer();
@@ -76,10 +75,7 @@ public class Principal {
             } while (opcion != 5);
             
         } 
-        } catch (Exception e) {
-            System.out.println("assdf");
-        }
-   
+        
     }
 
     //Metodo Verificacion de la contraseña Valor Boolean 
